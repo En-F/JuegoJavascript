@@ -29,7 +29,7 @@ h1 {
 #contenedor {
     display: flex;
     flex-direction: column;
-    justify-content: center; /* centra verticalmente */
-    align-items: center;     /* centra horizontalmente */
-    min-height: 100vh;       /* altura completa de la ventana */
+    justify-content: center; 
+    align-items: center;     
+     
 }
